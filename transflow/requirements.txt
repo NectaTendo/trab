@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+pydantic
+motor
+redis
+aio_pika
+python-dotenv
